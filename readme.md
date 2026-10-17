@@ -1,4 +1,5 @@
 Envanter Takip Sistemi
+
 Vetaş Plastik için geliştirilen bu sistem, fabrikanın IT ve teknik envanterinin dijital ortamda yönetilmesini ve izlenmesini sağlar. Sistem, donanımların çalışma durumlarını ve stok detaylarını takip etmeyi sağlar.
 
 🛠️ Özellikler
