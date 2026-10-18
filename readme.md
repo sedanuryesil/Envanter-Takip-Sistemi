@@ -22,3 +22,6 @@ Vetaş Plastik için geliştirilen bu sistem, fabrikanın IT ve teknik envanteri
 * **Arka Uç:** PHP
 * **Veritabanı:** MySQL / Microsoft SQL Server
 * **Sunucu ve Veri Araçları:** XAMPP, phpMyAdmin, Microsoft Excel
+
+
+>Bu proje, Vetaş Plastik fabrikasındaki IT süreçlerinde aktif olarak kullanılmaktadır.
