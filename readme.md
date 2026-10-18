@@ -1,7 +1,3 @@
-Hazırladığımız tüm bölümleri tek parça halinde, doğrudan README.md dosyanıza kopyalayıp yapıştırabileceğiniz biçimde derledim:
-
----
-
 # Envanter Takip Sistemi
 
 Vetaş Plastik için geliştirilen bu sistem, fabrikanın IT ve teknik envanterinin dijital ortamda yönetilmesini ve izlenmesini sağlar. Sistem, donanımların çalışma durumlarını ve stok detaylarını takip etmeyi sağlar.
@@ -23,5 +19,5 @@ Vetaş Plastik için geliştirilen bu sistem, fabrikanın IT ve teknik envanteri
 * **Veritabanı:** MySQL / Microsoft SQL Server
 * **Sunucu ve Veri Araçları:** XAMPP, phpMyAdmin, Microsoft Excel
 
-
->Bu proje, Vetaş Plastik fabrikasındaki IT süreçlerinde aktif olarak kullanılmaktadır.
+---
+*Bu proje, Vetaş Plastik fabrikasının IT biriminde aktif olarak kullanılmaktadır.*
